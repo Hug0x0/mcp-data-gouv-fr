@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Hug0x0/mcp-data-gouv-fr",
+  "title": "data.gouv.fr",
+  "description": "Search, inspect and preview French public datasets on data.gouv.fr.",
+  "repository": {
+    "url": "https://github.com/Hug0x0/mcp-data-gouv-fr",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "mcp-data-gouv-fr",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

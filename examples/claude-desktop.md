@@ -5,7 +5,7 @@
   "mcpServers": {
     "data-gouv-fr": {
       "command": "npx",
-      "args": ["mcp-data-gouv-fr"]
+      "args": ["-y", "mcp-data-gouv-fr"]
     }
   }
 }
