@@ -21,6 +21,14 @@ French open-data discovery, datasets, resources, organizations, and public API c
 
 ## Install
 
+Requires Node.js 20+.
+
+```bash
+claude mcp add data-gouv-fr -- npx -y mcp-data-gouv-fr
+```
+
+From source:
+
 ```bash
 npm install
 npm run build
@@ -35,7 +43,7 @@ npm run dev
   "mcpServers": {
     "data-gouv-fr": {
       "command": "npx",
-      "args": ["mcp-data-gouv-fr"]
+      "args": ["-y", "mcp-data-gouv-fr"]
     }
   }
 }

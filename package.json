@@ -1,6 +1,7 @@
 {
   "name": "mcp-data-gouv-fr",
   "version": "0.1.0",
+  "mcpName": "io.github.Hug0x0/mcp-data-gouv-fr",
   "description": "MCP server for searching and inspecting French public datasets on data.gouv.fr.",
   "type": "module",
   "bin": {
